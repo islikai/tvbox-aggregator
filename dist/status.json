@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-05T07:40:10.105Z",
-  "durationMs": 2599,
+  "builtAt": "2026-12-05T17:10:41.426Z",
+  "durationMs": 2089,
   "address": {
     "jsdelivr": "https://cdn.jsdelivr.net/gh/islikai/tvbox-aggregator@main/dist/config.json",
     "ghproxy": "https://gh-proxy.com/https://raw.githubusercontent.com/islikai/tvbox-aggregator/main/dist/config.json",
@@ -8,33 +8,43 @@
   },
   "upstreams": [
     {
-      "name": "实时聚合(822站,带延迟标注)",
-      "url": "https://cdn.jsdelivr.net/gh/qiuzhu682003/tvbox@main/tvbox.json",
+      "name": "聚合大仓",
+      "url": "https://cdn.jsdelivr.net/gh/hesanyue50-lang/tvbox-config@main/sources/lightconer.json",
       "ok": true,
-      "ms": 245,
+      "ms": 314,
       "count": {
-        "sites": 809,
-        "lives": 315
+        "sites": 482,
+        "lives": 20
       }
     },
     {
       "name": "家庭电视版(日更探活)",
       "url": "https://cdn.jsdelivr.net/gh/hesanyue50-lang/tvbox-config@main/sources/qist-jsm.json",
       "ok": true,
-      "ms": 865,
+      "ms": 482,
       "count": {
         "sites": 151,
         "lives": 2
       }
     },
     {
-      "name": "聚合大仓",
-      "url": "https://cdn.jsdelivr.net/gh/hesanyue50-lang/tvbox-config@main/sources/lightconer.json",
+      "name": "日聚合精选(短剧/官源)",
+      "url": "https://cdn.jsdelivr.net/gh/hanyurn/tvbox-config@main/agg_true.json",
       "ok": true,
-      "ms": 735,
+      "ms": 423,
       "count": {
-        "sites": 482,
-        "lives": 20
+        "sites": 98,
+        "lives": 11
+      }
+    },
+    {
+      "name": "实时聚合(822站,带延迟标注)",
+      "url": "https://cdn.jsdelivr.net/gh/qiuzhu682003/tvbox@main/tvbox.json",
+      "ok": true,
+      "ms": 1135,
+      "count": {
+        "sites": 804,
+        "lives": 388
       }
     },
     {
@@ -42,45 +52,35 @@
       "url": "https://cdn.jsdelivr.net/gh/hubeizgd1979/tvbox-config@main/dist/config.json",
       "ok": false,
       "error": "抓取失败(none): direct:404 | mirror:fail | api:tree-unavailable"
-    },
-    {
-      "name": "日聚合精选(短剧/官源)",
-      "url": "https://cdn.jsdelivr.net/gh/hanyurn/tvbox-config@main/agg_true.json",
-      "ok": true,
-      "ms": 2173,
-      "count": {
-        "sites": 98,
-        "lives": 11
-      }
     }
   ],
   "merged": {
-    "sites": 1255,
+    "sites": 1257,
     "lives": 30,
     "parses": 80,
-    "dupKey": 277,
-    "dupName": 8,
+    "dupKey": 265,
+    "dupName": 13,
     "spiderSource": "实时聚合(822站,带延迟标注)",
     "perOrigin": [
       {
-        "name": "实时聚合(822站,带延迟标注)",
-        "kept": 809,
-        "csp": 764
+        "name": "聚合大仓",
+        "kept": 472,
+        "csp": 460
       },
       {
         "name": "家庭电视版(日更探活)",
-        "kept": 98,
-        "csp": 95
-      },
-      {
-        "name": "聚合大仓",
-        "kept": 309,
-        "csp": 301
+        "kept": 134,
+        "csp": 134
       },
       {
         "name": "日聚合精选(短剧/官源)",
-        "kept": 39,
-        "csp": 14
+        "kept": 49,
+        "csp": 23
+      },
+      {
+        "name": "实时聚合(822站,带延迟标注)",
+        "kept": 602,
+        "csp": 560
       }
     ]
   }
