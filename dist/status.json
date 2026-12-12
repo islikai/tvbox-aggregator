@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-11T14:59:07.080Z",
-  "durationMs": 1870,
+  "builtAt": "2026-12-12T07:41:40.197Z",
+  "durationMs": 809,
   "address": {
     "jsdelivr": "https://cdn.jsdelivr.net/gh/islikai/tvbox-aggregator@main/dist/config.json",
     "ghproxy": "https://gh-proxy.com/https://raw.githubusercontent.com/islikai/tvbox-aggregator/main/dist/config.json",
@@ -8,58 +8,58 @@
   },
   "upstreams": [
     {
-      "name": "日更合并(含直播)",
-      "url": "https://cdn.jsdelivr.net/gh/hubeizgd1979/tvbox-config@main/dist/config.json",
-      "ok": false,
-      "error": "抓取失败(none): direct:404 | mirror:fail | api:tree-unavailable"
-    },
-    {
       "name": "家庭电视版(日更探活)",
       "url": "https://cdn.jsdelivr.net/gh/hesanyue50-lang/tvbox-config@main/sources/qist-jsm.json",
       "ok": true,
-      "ms": 1585,
+      "ms": 473,
       "count": {
         "sites": 144,
         "lives": 3
       }
     },
     {
-      "name": "日聚合精选(短剧/官源)",
-      "url": "https://cdn.jsdelivr.net/gh/hanyurn/tvbox-config@main/agg_true.json",
+      "name": "聚合大仓",
+      "url": "https://cdn.jsdelivr.net/gh/hesanyue50-lang/tvbox-config@main/sources/lightconer.json",
       "ok": true,
-      "ms": 416,
+      "ms": 551,
       "count": {
-        "sites": 98,
-        "lives": 11
+        "sites": 481,
+        "lives": 20
       }
+    },
+    {
+      "name": "日更合并(含直播)",
+      "url": "https://cdn.jsdelivr.net/gh/hubeizgd1979/tvbox-config@main/dist/config.json",
+      "ok": false,
+      "error": "抓取失败(none): direct:404 | mirror:fail | api:tree-unavailable"
     },
     {
       "name": "实时聚合(822站,带延迟标注)",
       "url": "https://cdn.jsdelivr.net/gh/qiuzhu682003/tvbox@main/tvbox.json",
       "ok": true,
-      "ms": 1307,
+      "ms": 756,
       "count": {
         "sites": 698,
         "lives": 207
       }
     },
     {
-      "name": "聚合大仓",
-      "url": "https://cdn.jsdelivr.net/gh/hesanyue50-lang/tvbox-config@main/sources/lightconer.json",
+      "name": "日聚合精选(短剧/官源)",
+      "url": "https://cdn.jsdelivr.net/gh/hanyurn/tvbox-config@main/agg_true.json",
       "ok": true,
-      "ms": 1368,
+      "ms": 329,
       "count": {
-        "sites": 481,
-        "lives": 20
+        "sites": 98,
+        "lives": 11
       }
     }
   ],
   "merged": {
-    "sites": 1128,
+    "sites": 1142,
     "lives": 31,
     "parses": 80,
-    "dupKey": 269,
-    "dupName": 24,
+    "dupKey": 268,
+    "dupName": 11,
     "spiderSource": "实时聚合(822站,带延迟标注)",
     "perOrigin": [
       {
@@ -68,19 +68,19 @@
         "csp": 135
       },
       {
-        "name": "日聚合精选(短剧/官源)",
-        "kept": 88,
-        "csp": 64
+        "name": "聚合大仓",
+        "kept": 453,
+        "csp": 445
       },
       {
         "name": "实时聚合(822站,带延迟标注)",
-        "kept": 615,
-        "csp": 574
+        "kept": 507,
+        "csp": 467
       },
       {
-        "name": "聚合大仓",
-        "kept": 281,
-        "csp": 274
+        "name": "日聚合精选(短剧/官源)",
+        "kept": 38,
+        "csp": 15
       }
     ]
   }
