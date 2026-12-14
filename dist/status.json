@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-14T05:02:03.100Z",
-  "durationMs": 1689,
+  "builtAt": "2026-12-14T22:30:50.881Z",
+  "durationMs": 1513,
   "address": {
     "jsdelivr": "https://cdn.jsdelivr.net/gh/islikai/tvbox-aggregator@main/dist/config.json",
     "ghproxy": "https://gh-proxy.com/https://raw.githubusercontent.com/islikai/tvbox-aggregator/main/dist/config.json",
@@ -11,7 +11,7 @@
       "name": "家庭电视版(日更探活)",
       "url": "https://cdn.jsdelivr.net/gh/hesanyue50-lang/tvbox-config@main/sources/qist-jsm.json",
       "ok": true,
-      "ms": 977,
+      "ms": 836,
       "count": {
         "sites": 144,
         "lives": 3
@@ -21,7 +21,7 @@
       "name": "聚合大仓",
       "url": "https://cdn.jsdelivr.net/gh/hesanyue50-lang/tvbox-config@main/sources/lightconer.json",
       "ok": true,
-      "ms": 646,
+      "ms": 723,
       "count": {
         "sites": 481,
         "lives": 20
@@ -34,32 +34,32 @@
       "error": "抓取失败(none): direct:404 | mirror:fail | api:tree-unavailable"
     },
     {
+      "name": "实时聚合(822站,带延迟标注)",
+      "url": "https://cdn.jsdelivr.net/gh/qiuzhu682003/tvbox@main/tvbox.json",
+      "ok": true,
+      "ms": 1261,
+      "count": {
+        "sites": 771,
+        "lives": 354
+      }
+    },
+    {
       "name": "日聚合精选(短剧/官源)",
       "url": "https://cdn.jsdelivr.net/gh/hanyurn/tvbox-config@main/agg_true.json",
       "ok": true,
-      "ms": 434,
+      "ms": 664,
       "count": {
         "sites": 98,
         "lives": 11
       }
-    },
-    {
-      "name": "实时聚合(822站,带延迟标注)",
-      "url": "https://cdn.jsdelivr.net/gh/qiuzhu682003/tvbox@main/tvbox.json",
-      "ok": true,
-      "ms": 1252,
-      "count": {
-        "sites": 699,
-        "lives": 529
-      }
     }
   ],
   "merged": {
-    "sites": 1148,
+    "sites": 1222,
     "lives": 31,
     "parses": 80,
     "dupKey": 261,
-    "dupName": 13,
+    "dupName": 11,
     "spiderSource": "实时聚合(822站,带延迟标注)",
     "perOrigin": [
       {
@@ -73,14 +73,14 @@
         "csp": 445
       },
       {
-        "name": "日聚合精选(短剧/官源)",
-        "kept": 48,
-        "csp": 24
+        "name": "实时聚合(822站,带延迟标注)",
+        "kept": 586,
+        "csp": 554
       },
       {
-        "name": "实时聚合(822站,带延迟标注)",
-        "kept": 503,
-        "csp": 464
+        "name": "日聚合精选(短剧/官源)",
+        "kept": 39,
+        "csp": 15
       }
     ]
   }
