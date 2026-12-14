@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-13T13:22:42.694Z",
-  "durationMs": 1610,
+  "builtAt": "2026-12-14T05:02:03.100Z",
+  "durationMs": 1689,
   "address": {
     "jsdelivr": "https://cdn.jsdelivr.net/gh/islikai/tvbox-aggregator@main/dist/config.json",
     "ghproxy": "https://gh-proxy.com/https://raw.githubusercontent.com/islikai/tvbox-aggregator/main/dist/config.json",
@@ -11,7 +11,7 @@
       "name": "家庭电视版(日更探活)",
       "url": "https://cdn.jsdelivr.net/gh/hesanyue50-lang/tvbox-config@main/sources/qist-jsm.json",
       "ok": true,
-      "ms": 592,
+      "ms": 977,
       "count": {
         "sites": 144,
         "lives": 3
@@ -21,20 +21,10 @@
       "name": "聚合大仓",
       "url": "https://cdn.jsdelivr.net/gh/hesanyue50-lang/tvbox-config@main/sources/lightconer.json",
       "ok": true,
-      "ms": 583,
+      "ms": 646,
       "count": {
         "sites": 481,
         "lives": 20
-      }
-    },
-    {
-      "name": "日聚合精选(短剧/官源)",
-      "url": "https://cdn.jsdelivr.net/gh/hanyurn/tvbox-config@main/agg_true.json",
-      "ok": true,
-      "ms": 360,
-      "count": {
-        "sites": 98,
-        "lives": 11
       }
     },
     {
@@ -44,10 +34,20 @@
       "error": "抓取失败(none): direct:404 | mirror:fail | api:tree-unavailable"
     },
     {
+      "name": "日聚合精选(短剧/官源)",
+      "url": "https://cdn.jsdelivr.net/gh/hanyurn/tvbox-config@main/agg_true.json",
+      "ok": true,
+      "ms": 434,
+      "count": {
+        "sites": 98,
+        "lives": 11
+      }
+    },
+    {
       "name": "实时聚合(822站,带延迟标注)",
       "url": "https://cdn.jsdelivr.net/gh/qiuzhu682003/tvbox@main/tvbox.json",
       "ok": true,
-      "ms": 1562,
+      "ms": 1252,
       "count": {
         "sites": 699,
         "lives": 529
