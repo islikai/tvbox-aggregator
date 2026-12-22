@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-22T11:30:21.932Z",
-  "durationMs": 933,
+  "builtAt": "2026-12-22T19:16:33.953Z",
+  "durationMs": 994,
   "address": {
     "jsdelivr": "https://cdn.jsdelivr.net/gh/islikai/tvbox-aggregator@main/dist/config.json",
     "ghproxy": "https://gh-proxy.com/https://raw.githubusercontent.com/islikai/tvbox-aggregator/main/dist/config.json",
@@ -11,7 +11,7 @@
       "name": "实时聚合(822站,带延迟标注)",
       "url": "https://cdn.jsdelivr.net/gh/qiuzhu682003/tvbox@main/tvbox.json",
       "ok": true,
-      "ms": 239,
+      "ms": 223,
       "count": {
         "sites": 723,
         "lives": 417
@@ -21,7 +21,7 @@
       "name": "日聚合精选(短剧/官源)",
       "url": "https://cdn.jsdelivr.net/gh/hanyurn/tvbox-config@main/agg_true.json",
       "ok": true,
-      "ms": 399,
+      "ms": 30,
       "count": {
         "sites": 98,
         "lives": 10
