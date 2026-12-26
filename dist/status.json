@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-26T02:18:40.589Z",
-  "durationMs": 820,
+  "builtAt": "2026-12-26T09:51:25.681Z",
+  "durationMs": 1071,
   "address": {
     "jsdelivr": "https://cdn.jsdelivr.net/gh/islikai/tvbox-aggregator@main/dist/config.json",
     "ghproxy": "https://gh-proxy.com/https://raw.githubusercontent.com/islikai/tvbox-aggregator/main/dist/config.json",
@@ -11,7 +11,7 @@
       "name": "实时聚合(822站,带延迟标注)",
       "url": "https://cdn.jsdelivr.net/gh/qiuzhu682003/tvbox@main/tvbox.json",
       "ok": true,
-      "ms": 632,
+      "ms": 188,
       "count": {
         "sites": 730,
         "lives": 272
@@ -21,17 +21,11 @@
       "name": "日聚合精选(短剧/官源)",
       "url": "https://cdn.jsdelivr.net/gh/hanyurn/tvbox-config@main/agg_true.json",
       "ok": true,
-      "ms": 12,
+      "ms": 513,
       "count": {
-        "sites": 98,
-        "lives": 10
+        "sites": 72,
+        "lives": 8
       }
-    },
-    {
-      "name": "家庭电视版(日更探活)",
-      "url": "https://cdn.jsdelivr.net/gh/hesanyue50-lang/tvbox-config@main/sources/qist-jsm.json",
-      "ok": false,
-      "error": "抓取失败(none): direct:404 | mirror:fail | api:tree-unavailable"
     },
     {
       "name": "日更合并(含直播)",
@@ -44,13 +38,19 @@
       "url": "https://cdn.jsdelivr.net/gh/hesanyue50-lang/tvbox-config@main/sources/lightconer.json",
       "ok": false,
       "error": "抓取失败(none): direct:404 | mirror:fail | api:tree-unavailable"
+    },
+    {
+      "name": "家庭电视版(日更探活)",
+      "url": "https://cdn.jsdelivr.net/gh/hesanyue50-lang/tvbox-config@main/sources/qist-jsm.json",
+      "ok": false,
+      "error": "抓取失败(none): direct:404 | mirror:fail | api:tree-unavailable"
     }
   ],
   "merged": {
-    "sites": 784,
-    "lives": 11,
+    "sites": 759,
+    "lives": 9,
     "parses": 80,
-    "dupKey": 44,
+    "dupKey": 43,
     "dupName": 0,
     "spiderSource": "实时聚合(822站,带延迟标注)",
     "perOrigin": [
@@ -61,7 +61,7 @@
       },
       {
         "name": "日聚合精选(短剧/官源)",
-        "kept": 54,
+        "kept": 29,
         "csp": 29
       }
     ]
