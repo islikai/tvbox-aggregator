@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-27T23:48:23.099Z",
-  "durationMs": 1233,
+  "builtAt": "2026-12-28T06:18:26.898Z",
+  "durationMs": 1984,
   "address": {
     "jsdelivr": "https://cdn.jsdelivr.net/gh/islikai/tvbox-aggregator@main/dist/config.json",
     "ghproxy": "https://gh-proxy.com/https://raw.githubusercontent.com/islikai/tvbox-aggregator/main/dist/config.json",
@@ -8,13 +8,29 @@
   },
   "upstreams": [
     {
+      "name": "家庭电视版(日更探活)",
+      "url": "https://cdn.jsdelivr.net/gh/hesanyue50-lang/tvbox-config@main/sources/qist-jsm.json",
+      "ok": false,
+      "error": "抓取失败(none): direct:404 | mirror:fail | api:tree-unavailable"
+    },
+    {
+      "name": "日聚合精选(短剧/官源)",
+      "url": "https://cdn.jsdelivr.net/gh/hanyurn/tvbox-config@main/agg_true.json",
+      "ok": true,
+      "ms": 295,
+      "count": {
+        "sites": 72,
+        "lives": 8
+      }
+    },
+    {
       "name": "实时聚合(822站,带延迟标注)",
       "url": "https://cdn.jsdelivr.net/gh/qiuzhu682003/tvbox@main/tvbox.json",
       "ok": true,
-      "ms": 864,
+      "ms": 1286,
       "count": {
-        "sites": 801,
-        "lives": 482
+        "sites": 736,
+        "lives": 522
       }
     },
     {
@@ -28,41 +44,25 @@
       "url": "https://cdn.jsdelivr.net/gh/hubeizgd1979/tvbox-config@main/dist/config.json",
       "ok": false,
       "error": "抓取失败(none): direct:404 | mirror:fail | api:tree-unavailable"
-    },
-    {
-      "name": "家庭电视版(日更探活)",
-      "url": "https://cdn.jsdelivr.net/gh/hesanyue50-lang/tvbox-config@main/sources/qist-jsm.json",
-      "ok": false,
-      "error": "抓取失败(none): direct:404 | mirror:fail | api:tree-unavailable"
-    },
-    {
-      "name": "日聚合精选(短剧/官源)",
-      "url": "https://cdn.jsdelivr.net/gh/hanyurn/tvbox-config@main/agg_true.json",
-      "ok": true,
-      "ms": 312,
-      "count": {
-        "sites": 72,
-        "lives": 8
-      }
     }
   ],
   "merged": {
-    "sites": 829,
+    "sites": 765,
     "lives": 9,
     "parses": 80,
-    "dupKey": 44,
+    "dupKey": 43,
     "dupName": 0,
     "spiderSource": "实时聚合(822站,带延迟标注)",
     "perOrigin": [
       {
-        "name": "实时聚合(822站,带延迟标注)",
-        "kept": 801,
-        "csp": 749
+        "name": "日聚合精选(短剧/官源)",
+        "kept": 72,
+        "csp": 72
       },
       {
-        "name": "日聚合精选(短剧/官源)",
-        "kept": 28,
-        "csp": 28
+        "name": "实时聚合(822站,带延迟标注)",
+        "kept": 693,
+        "csp": 650
       }
     ]
   }
