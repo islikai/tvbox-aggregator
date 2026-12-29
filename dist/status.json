@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-28T17:43:38.952Z",
-  "durationMs": 1028,
+  "builtAt": "2026-12-29T01:50:17.518Z",
+  "durationMs": 1038,
   "address": {
     "jsdelivr": "https://cdn.jsdelivr.net/gh/islikai/tvbox-aggregator@main/dist/config.json",
     "ghproxy": "https://gh-proxy.com/https://raw.githubusercontent.com/islikai/tvbox-aggregator/main/dist/config.json",
@@ -11,25 +11,21 @@
       "name": "实时聚合(822站,带延迟标注)",
       "url": "https://cdn.jsdelivr.net/gh/qiuzhu682003/tvbox@main/tvbox.json",
       "ok": true,
-      "ms": 263,
+      "ms": 627,
       "count": {
         "sites": 736,
         "lives": 522
       }
     },
     {
-      "name": "日聚合精选(短剧/官源)",
-      "url": "https://cdn.jsdelivr.net/gh/hanyurn/tvbox-config@main/agg_true.json",
-      "ok": true,
-      "ms": 24,
-      "count": {
-        "sites": 72,
-        "lives": 8
-      }
-    },
-    {
       "name": "日更合并(含直播)",
       "url": "https://cdn.jsdelivr.net/gh/hubeizgd1979/tvbox-config@main/dist/config.json",
+      "ok": false,
+      "error": "抓取失败(none): direct:404 | mirror:fail | api:tree-unavailable"
+    },
+    {
+      "name": "家庭电视版(日更探活)",
+      "url": "https://cdn.jsdelivr.net/gh/hesanyue50-lang/tvbox-config@main/sources/qist-jsm.json",
       "ok": false,
       "error": "抓取失败(none): direct:404 | mirror:fail | api:tree-unavailable"
     },
@@ -40,10 +36,14 @@
       "error": "抓取失败(none): direct:404 | mirror:fail | api:tree-unavailable"
     },
     {
-      "name": "家庭电视版(日更探活)",
-      "url": "https://cdn.jsdelivr.net/gh/hesanyue50-lang/tvbox-config@main/sources/qist-jsm.json",
-      "ok": false,
-      "error": "抓取失败(none): direct:404 | mirror:fail | api:tree-unavailable"
+      "name": "日聚合精选(短剧/官源)",
+      "url": "https://cdn.jsdelivr.net/gh/hanyurn/tvbox-config@main/agg_true.json",
+      "ok": true,
+      "ms": 283,
+      "count": {
+        "sites": 72,
+        "lives": 8
+      }
     }
   ],
   "merged": {
