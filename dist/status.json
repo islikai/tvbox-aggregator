@@ -1,6 +1,6 @@
 {
-  "builtAt": "2027-01-02T11:25:30.431Z",
-  "durationMs": 961,
+  "builtAt": "2027-01-02T18:19:42.073Z",
+  "durationMs": 1013,
   "address": {
     "jsdelivr": "https://cdn.jsdelivr.net/gh/islikai/tvbox-aggregator@main/dist/config.json",
     "ghproxy": "https://gh-proxy.com/https://raw.githubusercontent.com/islikai/tvbox-aggregator/main/dist/config.json",
@@ -11,17 +11,17 @@
       "name": "实时聚合(822站,带延迟标注)",
       "url": "https://cdn.jsdelivr.net/gh/qiuzhu682003/tvbox@main/tvbox.json",
       "ok": true,
-      "ms": 758,
+      "ms": 225,
       "count": {
-        "sites": 834,
-        "lives": 470
+        "sites": 798,
+        "lives": 453
       }
     },
     {
       "name": "日聚合精选(短剧/官源)",
       "url": "https://cdn.jsdelivr.net/gh/hanyurn/tvbox-config@main/agg_true.json",
       "ok": true,
-      "ms": 71,
+      "ms": 515,
       "count": {
         "sites": 72,
         "lives": 8
@@ -47,22 +47,22 @@
     }
   ],
   "merged": {
-    "sites": 863,
+    "sites": 828,
     "lives": 9,
     "parses": 80,
-    "dupKey": 43,
+    "dupKey": 42,
     "dupName": 0,
     "spiderSource": "实时聚合(822站,带延迟标注)",
     "perOrigin": [
       {
         "name": "实时聚合(822站,带延迟标注)",
-        "kept": 834,
-        "csp": 776
+        "kept": 798,
+        "csp": 745
       },
       {
         "name": "日聚合精选(短剧/官源)",
-        "kept": 29,
-        "csp": 29
+        "kept": 30,
+        "csp": 30
       }
     ]
   }
