@@ -1,6 +1,6 @@
 {
-  "builtAt": "2027-01-02T03:26:28.068Z",
-  "durationMs": 858,
+  "builtAt": "2027-01-02T11:25:30.431Z",
+  "durationMs": 961,
   "address": {
     "jsdelivr": "https://cdn.jsdelivr.net/gh/islikai/tvbox-aggregator@main/dist/config.json",
     "ghproxy": "https://gh-proxy.com/https://raw.githubusercontent.com/islikai/tvbox-aggregator/main/dist/config.json",
@@ -11,17 +11,17 @@
       "name": "实时聚合(822站,带延迟标注)",
       "url": "https://cdn.jsdelivr.net/gh/qiuzhu682003/tvbox@main/tvbox.json",
       "ok": true,
-      "ms": 225,
+      "ms": 758,
       "count": {
-        "sites": 798,
-        "lives": 453
+        "sites": 834,
+        "lives": 470
       }
     },
     {
       "name": "日聚合精选(短剧/官源)",
       "url": "https://cdn.jsdelivr.net/gh/hanyurn/tvbox-config@main/agg_true.json",
       "ok": true,
-      "ms": 54,
+      "ms": 71,
       "count": {
         "sites": 72,
         "lives": 8
@@ -34,35 +34,35 @@
       "error": "抓取失败(none): direct:404 | mirror:fail | api:tree-unavailable"
     },
     {
-      "name": "家庭电视版(日更探活)",
-      "url": "https://cdn.jsdelivr.net/gh/hesanyue50-lang/tvbox-config@main/sources/qist-jsm.json",
+      "name": "聚合大仓",
+      "url": "https://cdn.jsdelivr.net/gh/hesanyue50-lang/tvbox-config@main/sources/lightconer.json",
       "ok": false,
       "error": "抓取失败(none): direct:404 | mirror:fail | api:tree-unavailable"
     },
     {
-      "name": "聚合大仓",
-      "url": "https://cdn.jsdelivr.net/gh/hesanyue50-lang/tvbox-config@main/sources/lightconer.json",
+      "name": "家庭电视版(日更探活)",
+      "url": "https://cdn.jsdelivr.net/gh/hesanyue50-lang/tvbox-config@main/sources/qist-jsm.json",
       "ok": false,
       "error": "抓取失败(none): direct:404 | mirror:fail | api:tree-unavailable"
     }
   ],
   "merged": {
-    "sites": 828,
+    "sites": 863,
     "lives": 9,
     "parses": 80,
-    "dupKey": 42,
+    "dupKey": 43,
     "dupName": 0,
     "spiderSource": "实时聚合(822站,带延迟标注)",
     "perOrigin": [
       {
         "name": "实时聚合(822站,带延迟标注)",
-        "kept": 798,
-        "csp": 745
+        "kept": 834,
+        "csp": 776
       },
       {
         "name": "日聚合精选(短剧/官源)",
-        "kept": 30,
-        "csp": 30
+        "kept": 29,
+        "csp": 29
       }
     ]
   }
